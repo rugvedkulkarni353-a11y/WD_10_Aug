@@ -1,0 +1,30 @@
+/* Cominator Selector */
+/* It shows relationships between child and parent elements */
+
+/* Descendant CS ( ) */
+/* It will target Direct and Indirect child elements */
+div p {
+    color: darkred;
+    font-size: 20px;
+}
+
+/* Child CS ( > ) */
+/* It will target only direct child elements */
+div > p {
+    color: darkgray !important;
+    font-variant: small-caps;
+}
+
+/* Adjacent Sibling CS ( + ) */
+/* It will target the element that is immediately followed by another element */
+div + p {
+    color: red !important;
+    font-size: 16px;
+}
+
+/* General Sibling CS ( ~ ) */
+/* It will target all elements that are siblings of a specified element */
+div ~ p {
+    color:black;
+    background-color: lightgray;
+}

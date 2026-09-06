@@ -1,0 +1,32 @@
+img{
+    width: 100%;
+    height: auto;
+}
+section{
+    height: 90vh;
+    width: 100%;
+    Display: flex;\
+    justify-content:space-evenly;
+    align-items:center;
+    flex-wrap:wrap;
+    gap: 20px;
+}    
+div{
+    height: 250px;
+    width: 250px;
+    /* border-style:double; */
+    
+}
+h3{
+    color: rgb(6, 151, 122);
+    text-align: center;
+    font-size: 20px;
+}
+img:hover{
+    height: 200px;
+    width: 300px;
+    background-color: rgb(138, 208, 101);
+}
+h3:hover{
+    display: none;
+}    

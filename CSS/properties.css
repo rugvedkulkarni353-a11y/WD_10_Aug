@@ -1,0 +1,52 @@
+/* Test property */
+p {
+    color: rgb(146, 135, 239);
+    font-size: 20px;
+    text-indent: 50px;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: rgb(179, 76, 42);
+    text-transform: uppercase;
+}
+h1 {
+    color:gray;
+    text-align: center;
+    Text-shadow: 2px 2px 5px rgb(205, 30, 30);
+
+    /* Font Properties */
+    font-family: Trebuchet MS;
+    font-size: 50px;
+    font-weight: bold;
+    font-style: oblique;
+    font-variant: small-caps;
+}
+/* background properties */
+section {
+    height: 90vh;
+    width: 100%;
+    /* background-color: rgb(228, 221, 219); */
+    /* background: radial-gradient( rgb(228, 221, 219), rgb(179, 76, 42), rgb(205, 30, 30), rgb(6, 151, 122)); */
+    background-image: url(../HTML/wallpaperflare.com_wallpaper.jpg),url("./Uncharted_\ Legacy\ of\ Thieves\ Collection\ 05-09-2026\ 00_46_47.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-blend-mode:overlay;
+    opacity: 1.2;
+
+}
+div {
+    font-size: 40px;
+    height: 100px;
+    width: 1000px;
+    background:linear-gradient(pink, purple);
+    border-style:double;
+    /* text-align: center; */
+    margin: 20px 20px 20px 20px;
+     /* margin-top: 20px;
+    margin-bottom: 20px; */
+    /* padding top: 20px; */
+    padding: 20px 20px 20px 500px;
+} 
+    
+
